@@ -18,6 +18,9 @@ _**1.2. What we are not testing**_
 
 ### 5.0. Deliverables  ###
 
+_**5.1. Test Suite "Running the project"**_ 
+[Test Case 1.1](https://www.dropbox.com/s/897qtrbmlm3jhg4/Testcas-01Loadingandstartingproject.xlsx?dl=0)
+
 ### 6.0. Environment  ###
 
 ### 7.0. Tools  ###
