@@ -29,3 +29,7 @@ The system is accessed through the [jar](https://www.dropbox.com/s/1flkhpop5hem6
 
 _**2.2.2. Use Case 2 (Before game player options)**_   
 Once the game is started through the jar, player has 2 options - to start playing the game by pressing "New Hand" button on the bottom left side or to exit by pressing "Exit" button on the bottom right side(the player can exit also with pressing "X" on the Brooklyn Bridge Poker Interface Window on the top right)
+
+_**2.2.3. Use Case 2 (Gameplay)**_   
+When the "New Hand" is pressed we have 
+1. New Hand button is becoming inactive
