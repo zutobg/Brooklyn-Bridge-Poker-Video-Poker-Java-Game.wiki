@@ -15,3 +15,14 @@ _**1.3. Overview of Document**_
 The next chapter, the **Overall Description** section, of this document gives an overview of the functionality of the product, what has been developed by now (August 23th) and what need to be developed in the future. It describes the informal requirements and is used to establish a context for the technical requirements specification in the next chapter.
 The third chapter, **Requirements Specification section**, of this document is written primarily for the developers and describes in technical terms the details of the functionality of the game.
 Both sections of the document describe the same software product in its entirety, but are intended for different audiences and thus use different language.
+
+### 2.0. Overall description ###
+_**2.1. System Environment**_  
+![System Environment](http://i.imgur.com/PFjVHFi.png)   
+<p align="center"><b>Figure 1 - System Environment</b></p>
+
+The Game has one active actor and one cooperating system. The player make a action and the system respond with an answer. The **player** has an access to the System options, depending on which state of the game the player is. The **System** answer with an action, depending what choice the player is making. 
+
+_**2.2. Functional requirement specification**_   
+_**2.2.1. Use Case 1 (Accessing the system)**_    
+The system is accessed through the jar file. It consist of everything the player need in order to play the game.
