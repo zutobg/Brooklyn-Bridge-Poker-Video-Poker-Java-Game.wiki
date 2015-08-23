@@ -22,7 +22,7 @@ _**5.1. Test Suite "Running the project"**_
 
 [Test Case 1.1](https://www.dropbox.com/s/897qtrbmlm3jhg4/Testcas-01Loadingandstartingproject.xlsx?dl=0)
 
-_**5.1. Test Suite "User Interface"**_ 
+_**5.2. Test Suite "User Interface"**_ 
 
 [Test Case 2.1](https://www.dropbox.com/s/m6vc7td5d63q7b5/Test-case-2.1-PictureCorrect.xlsx?dl=0)  
 [Test Case 2.2](https://www.dropbox.com/s/u7i41auk3jw42sv/Test-case-2.2-Count-the-cards.xlsx?dl=0)  
@@ -33,6 +33,16 @@ _**5.1. Test Suite "User Interface"**_
 [Test Case 2.7](https://www.dropbox.com/s/o2y9bu8ssvalatc/Test-case-2.7-Number-of-inner-buttons.xlsx?dl=0)  
 [Test Case 2.8](https://www.dropbox.com/s/ehdnlegkhhzz9jn/Test-case-2.8-Available-points-table.xlsx?dl=0)  
 [Test Case 2.9](https://www.dropbox.com/s/y4iqh4l82z4fb1a/Test-case-2.9-Available-additional-fields.xlsx?dl=0)  
+
+_**5.2. Test Suite "Functional"**_ 
+
+[Test Case 3.1](https://www.dropbox.com/s/dzuj83l0okzh6yx/Test-case-3.1-Available-upper-checkboxes.xlsx?dl=0)  
+[Test Case 3.2](https://www.dropbox.com/s/q4u7qk4gse2ula2/Test-case-3.2-Border-Buttons-working.xlsx?dl=0)  
+[Test Case 3.3](https://www.dropbox.com/s/49t9jjeaz6tt6yl/Test-case-3.3-Working-buttons.xlsx?dl=0)  
+[Test Case 3.4](https://www.dropbox.com/s/pwwai4dmv6736k7/Test-case-3.4-Available-checkboxes.xlsx?dl=0)  
+[Test Case 3.5](https://www.dropbox.com/s/d9jl840jv3guub8/Test-case-3.5-Test-the-Credit-field.xlsx?dl=0)  
+[Test Case 3.6](https://www.dropbox.com/s/bueald4rl0t3474/Test-case-3.6-Test-the-Cash-field.xlsx?dl=0)  
+[Test Case 3.7](https://www.dropbox.com/s/uc6bc5wx0bomtsz/Test-case-3.7-Game-Over-condition.xlsx?dl=0)  
 
 ### 6.0. Environment  ###
 
