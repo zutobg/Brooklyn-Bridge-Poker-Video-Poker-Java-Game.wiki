@@ -24,15 +24,15 @@ _**5.1. Test Suite "Running the project"**_
 
 _**5.1. Test Suite "User Interface"**_ 
 
-[Test Case 2.1](https://www.dropbox.com/s/m6vc7td5d63q7b5/Test-case-2.1-PictureCorrect.xlsx?dl=0)
-[Test Case 2.2](https://www.dropbox.com/s/u7i41auk3jw42sv/Test-case-2.2-Count-the-cards.xlsx?dl=0)
-[Test Case 2.3](https://www.dropbox.com/s/h65kcswlger3mya/Test-case-2.3-Check-for-different-cards.xlsx?dl=0)
-[Test Case 2.4](https://www.dropbox.com/s/46wn3rxk8fz24fq/Test-case-2.4-Checkboxes-count.xlsx?dl=0)
-[Test Case 2.5](https://www.dropbox.com/s/sjynfgqcism320x/Test-case-2.5-Under-cards-checkboxes-count.xlsx?dl=0)
-[Test Case 2.6](https://www.dropbox.com/s/px27a6ehtr75vtn/Test-case-2.6-Number-of-border-buttons.xlsx?dl=0)
-[Test Case 2.7](https://www.dropbox.com/s/o2y9bu8ssvalatc/Test-case-2.7-Number-of-inner-buttons.xlsx?dl=0)
-[Test Case 2.8](https://www.dropbox.com/s/ehdnlegkhhzz9jn/Test-case-2.8-Available-points-table.xlsx?dl=0)
-[Test Case 2.9](https://www.dropbox.com/s/y4iqh4l82z4fb1a/Test-case-2.9-Available-additional-fields.xlsx?dl=0)
+[Test Case 2.1](https://www.dropbox.com/s/m6vc7td5d63q7b5/Test-case-2.1-PictureCorrect.xlsx?dl=0)  
+[Test Case 2.2](https://www.dropbox.com/s/u7i41auk3jw42sv/Test-case-2.2-Count-the-cards.xlsx?dl=0)  
+[Test Case 2.3](https://www.dropbox.com/s/h65kcswlger3mya/Test-case-2.3-Check-for-different-cards.xlsx?dl=0)  
+[Test Case 2.4](https://www.dropbox.com/s/46wn3rxk8fz24fq/Test-case-2.4-Checkboxes-count.xlsx?dl=0)  
+[Test Case 2.5](https://www.dropbox.com/s/sjynfgqcism320x/Test-case-2.5-Under-cards-checkboxes-count.xlsx?dl=0)  
+[Test Case 2.6](https://www.dropbox.com/s/px27a6ehtr75vtn/Test-case-2.6-Number-of-border-buttons.xlsx?dl=0)  
+[Test Case 2.7](https://www.dropbox.com/s/o2y9bu8ssvalatc/Test-case-2.7-Number-of-inner-buttons.xlsx?dl=0)  
+[Test Case 2.8](https://www.dropbox.com/s/ehdnlegkhhzz9jn/Test-case-2.8-Available-points-table.xlsx?dl=0)  
+[Test Case 2.9](https://www.dropbox.com/s/y4iqh4l82z4fb1a/Test-case-2.9-Available-additional-fields.xlsx?dl=0)  
 
 ### 6.0. Environment  ###
 
