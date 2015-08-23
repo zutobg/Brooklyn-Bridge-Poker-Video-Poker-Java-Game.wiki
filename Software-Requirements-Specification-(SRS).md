@@ -26,5 +26,6 @@ The Game has one active actor and one cooperating system. The player make a acti
 _**2.2. Functional requirement specification**_   
 _**2.2.1. Use Case 1 (Accessing the system)**_    
 The system is accessed through the [jar](https://www.dropbox.com/s/1flkhpop5hem6lb/Poker.jar?dl=0) file. It consist of everything the player need in order to play the game.
+
 _**2.2.2. Use Case 2 (Before game player options)**_   
 Once the game is started through the jar, player has 2 options - to start playing the game by pressing "New Hand" button on the bottom left side or to exit by pressing "Exit" button on the bottom right side(the player can exit also with pressing "X" on the Brooklyn Bridge Poker Interface Window on the top right)
